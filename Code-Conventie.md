@@ -29,9 +29,14 @@ Kort gezegd: UI doe je met UIcanvas
 
 
 
+
 Als je script veel variabelen heeft die public MOETEN zijn maak dan goed gebruik van Headers
 ![image](https://user-images.githubusercontent.com/70896922/174785210-45cb1949-16bf-4e70-8c59-441f7350de49.png)
+
 Dit zorgt ervoor dat alles nog wat extra overzichtelijker is wanneer het erin moet gezet worden.
+
+
+
 
 In verband met dat er iets moet gedaan worden met "Hitboxes" maak dan gebruik van tags zodat alles compact kan blijven op één (of misschien soms 2) scripts. Zo kunnen we DRY extra goed toepassen en dit zorgt ook voor een goed overzicht.
 ![image](https://user-images.githubusercontent.com/70896922/174785919-2f4cb6df-534e-4f89-bf2d-977530e256b3.png)
