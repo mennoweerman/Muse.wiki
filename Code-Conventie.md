@@ -38,6 +38,9 @@ Dit zorgt ervoor dat alles nog wat extra overzichtelijker is wanneer het erin mo
 
 
 
+
+
+
 In verband met dat er iets moet gedaan worden met "Hitboxes" maak dan gebruik van tags zodat alles compact kan blijven op één (of misschien soms 2) scripts. Zo kunnen we DRY extra goed toepassen en dit zorgt ook voor een goed overzicht.
 ![image](https://user-images.githubusercontent.com/70896922/174785919-2f4cb6df-534e-4f89-bf2d-977530e256b3.png)
 
